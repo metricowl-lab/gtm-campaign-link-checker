@@ -1,0 +1,6 @@
+homepage: "https://www.metricowl.co.uk"
+documentation: "https://www.metricowl.co.uk/gtm-templates#campaign-link-checker"
+versions:
+  # Latest version
+  - sha: 855cf8768eb272cd1005d1db5f4a2d9f406473d8
+    changeNotes: Initial release.
